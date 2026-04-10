@@ -1,7 +1,5 @@
 # GastroCare AI - Sistem Pakar Diagnostik Infeksi Gastro-Usus
 
-GastroCare AI adalah project aplikasi *expert system* (sistem pakar) medis yang dirancang untuk mendeteksi potensi penyakit atau infeksi pada saluran pencernaan gastro-intestinal berdasarkan keluhan dari pengguna. Aplikasi ini dikembangkan menggunakan framework UI **Streamlit** dan menerapkan algoritma *Forward Chaining* yang dilengkapi dengan kalkulasi *Partial Node Evaluation Ratio* untuk menghasilkan persentase probabilitas diagnosis yang lebih akurat dan rasional.
-
 ---
 
 ## ⚙️ Alur Kerja Sistem (Workflow)
